@@ -1,0 +1,9 @@
+body {font-family: Arial, sans-serif;margin: 20px;}
+
+h1, h2 {color: #d4af37;}
+
+nav, footer {background: #181818; color: rgb(255, 255, 255);padding: 10px;}
+
+nav a {color: white;margin-right: 15px;}
+
+img {width: 200px;}
