@@ -1,0 +1,51 @@
+
+body {background-color: #000000;color: #d4af37;}
+
+h1, h2, h3 {color: #fca000;}
+
+a {color: #f0c84b;}
+
+a:hover {color: #ffd700;}
+
+label {display: block;margin-top: 10px;color: #d4af37;}
+
+input,
+select,
+textarea {background-color: #141414;color: #f5d76e;border: 1px solid #d4af37;}
+
+input:focus,
+select:focus,
+textarea:focus {outline: 2px solid #ffd700}
+
+input:user-invalid,
+textarea:user-invalid {border-color: #ff4d4d;}
+
+button {background-color: #d4af37;color: #000000;border: 1px solid #ffd700;cursor: pointer;margin-top: 10px;}
+
+button:hover {background-color: #ffd700;}
+
+img {
+  width: 250px;
+  height: 380px;
+  object-fit: cover;
+  border: 1px solid #d4af37;}
+
+.voce-link {
+  margin-right: 16px;
+  font-weight: bold;}
+
+.blocco-info {
+  margin-bottom: 20px;}
+
+.vetrina-foto {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 20px;}
+
+.modulo-invio {
+  max-width: 500px;
+  margin-bottom: 20px;}
+
+.messaggio-ok {
+  color: #ffd700;}

@@ -1,0 +1,35 @@
+
+{% extends "layout.html" %}
+
+{% block titolo %}Recensioni - Vale 2 Busy{% endblock %}
+
+{% block corpo %}
+  <h2>Recensioni</h2>
+
+  {% if esito %}
+    <p class="messaggio-ok"><strong>{{ esito }}</strong></p>
+  {% endif %}
+
+  <form action="{{ url_for('pagina_feedback') }}" method="post" class="modulo-invio">
+    <fieldset>
+      <legend>Lascia una recensione</legend>
+
+      <label for="nome">Nome</label>
+      <input type="text" id="nome" name="nome" minlength="2" required>
+
+      <label for="testo">Recensione</label>
+      <textarea id="testo" name="testo" rows="3" required></textarea>
+
+      <button type="submit">Invia</button>
+    </fieldset>
+  </form>
+
+  {% if feedbacks %}
+    <section class="blocco-info">
+      <h3>Recensioni inserite</h3>
+      {% for item in feedbacks %}
+        <p><strong>{{ item.cliente }}:</strong> {{ item.commento }}</p>
+      {% endfor %}
+    </section>
+  {% endif %}
+{% endblock %}

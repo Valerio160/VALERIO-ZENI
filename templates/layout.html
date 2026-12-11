@@ -1,0 +1,32 @@
+
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <title>{% block titolo %}Vale 2 Busy{% endblock %}</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='stile.css') }}">
+</head>
+<body>
+  <header class="testata-sito">
+    <h1>Vale 2 Busy</h1>
+    <p>Barbershop - Tagli e Barba</p>
+    <nav class="barra-menu">
+      {% for voce in menu %}
+        <a href="{{ url_for(voce.rotta) }}" class="voce-link">{{ voce.titolo }}</a>
+      {% endfor %}
+    </nav>
+  </header>
+
+  <hr>
+
+  <main class="area-contenuto">
+    {% block corpo %}{% endblock %}
+  </main>
+
+  <hr>
+
+  <footer class="piede-sito">
+    <p>Vale 2 Busy</p>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,22 @@
+
+{% extends "layout.html" %}
+
+{% block titolo %}Tagli - Vale 2 Busy{% endblock %}
+
+{% block corpo %}
+  <h2>Tagli</h2>
+
+  <h3>1) Sfumature</h3>
+  <div class="vetrina-foto">
+    {% for file_img in sfumature %}
+      <img src="{{ url_for('static', filename='img/' ~ file_img) }}" alt="Sfumatura {{ file_img }}">
+    {% endfor %}
+  </div>
+
+  <h3>2) Disegni</h3>
+  <div class="vetrina-foto">
+    {% for file_img in disegni %}
+      <img src="{{ url_for('static', filename='img/' ~ file_img) }}" alt="Disegno {{ file_img }}">
+    {% endfor %}
+  </div>
+{% endblock %}
