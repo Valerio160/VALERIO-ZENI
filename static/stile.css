@@ -52,3 +52,22 @@ img {
 .messaggio-ok {
   color: #ffd700;
 }
+
+.tabella-prezzi {
+  border-collapse: collapse;
+  width: 100%;
+  max-width: 450px;
+  margin-top: 12px;
+}
+
+.tabella-prezzi th,
+.tabella-prezzi td {
+  border: 1px solid #d4af37;
+  padding: 8px 12px;
+  text-align: left;
+}
+
+.tabella-prezzi th {
+  background-color: #141414;
+  color: #fca000;
+}
