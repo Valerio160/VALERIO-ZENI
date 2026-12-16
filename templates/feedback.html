@@ -3,23 +3,23 @@
 
 {% block titolo %}Recensioni - Vale 2 Busy{% endblock %}
 
-{% block corpo %}
+{% block contenuto %}
   <h2>Recensioni</h2>
 
   {% if esito %}
     <p class="messaggio-ok"><strong>{{ esito }}</strong></p>
   {% endif %}
 
-  <form action="{{ url_for('pagina_feedback') }}" method="post" class="modulo-invio">
+  <form action="/feedback" method="post" class="modulo-invio">
     <fieldset>
       <legend>Lascia una recensione</legend>
 
       <label for="nome">Nome</label>
-      <input type="text" id="nome" name="nome" minlength="2" required>
-
+      <input type="text" id="nome" name="nome" required>
+      <br>
       <label for="testo">Recensione</label>
       <textarea id="testo" name="testo" rows="3" required></textarea>
-
+      <br>
       <button type="submit">Invia</button>
     </fieldset>
   </form>
